@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://duwlj0pnhne4t"]
+
+[ext_resource type="Texture2D" uid="uid://c3pfcurook6e" path="res://PlayerCharacters/Alfonse/Sprites/Alfonse.png" id="1_jepfl"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jhdm1"]
+atlas = ExtResource("1_jepfl")
+region = Rect2(14, 26, 70, 71)
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_jepfl"]
+radius = 32.0
+height = 66.0
+
+[node name="Alfonse" type="CharacterBody2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = SubResource("AtlasTexture_jhdm1")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+shape = SubResource("CapsuleShape2D_jepfl")

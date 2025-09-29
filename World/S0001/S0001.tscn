@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://3182jp2t35ce"]
+
+[ext_resource type="PackedScene" uid="uid://duwlj0pnhne4t" path="res://PlayerCharacters/Alfonse/Alfonse.tscn" id="1_78hnv"]
+
+[node name="S0001" type="Node2D"]
+
+[node name="Alfonse" parent="." instance=ExtResource("1_78hnv")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
